@@ -16,7 +16,7 @@ Também trabalho com aplicações web.
     <td width="50%" valign="top">
       <a href="https://github.com/mateusgomst/tcc-eixo-suspenso-free-flow"><img src="img/tcc.jpg" alt="Caminhão em um pórtico free flow, com o eixo suspenso em vermelho" width="100%"></a>
       <br><b><a href="https://github.com/mateusgomst/tcc-eixo-suspenso-free-flow">TCC: eixo suspenso em free flow</a></b><br>
-      Visão computacional para contar os eixos de caminhões e achar os suspensos em pedágios sem cancela. PUC Goiás.
+      Visão computacional para contar os eixos de caminhões e achar os suspensos em pedágios sem cancela.
     </td>
   </tr>
 </table>
