@@ -14,7 +14,7 @@ Também trabalho com aplicações web.
       Launcher de terminal em Rust para Claude Code, Codex e Kiro, com o git diff e um shell ao lado.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mateusgomst/tcc-eixo-suspenso-free-flow"><img src="img/tcc.svg" alt="Ilustração de um caminhão de cinco eixos com um eixo suspenso destacado" width="100%"></a>
+      <a href="https://github.com/mateusgomst/tcc-eixo-suspenso-free-flow"><img src="img/tcc.jpg" alt="Caminhão em um pórtico free flow, com o eixo traseiro marcado como suspenso" width="100%"></a>
       <br><b><a href="https://github.com/mateusgomst/tcc-eixo-suspenso-free-flow">TCC: eixo suspenso em free flow</a></b><br>
       Visão computacional para contar os eixos de caminhões e achar os suspensos em pedágios sem cancela. PUC Goiás.
     </td>
